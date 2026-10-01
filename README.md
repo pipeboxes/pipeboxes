@@ -14,13 +14,13 @@ QA Analyst focused on functional testing, API validation, and quality assurance 
 
 - UI/UX Validation
 
-- Test Automation (Selenium - Playwright)
+- Test Automation (Selenium - Playwright - Pytest)
 
 - Testim
 
 🛠️ Tools
 
-- Postman
+- Postman - BRUNO
 
 - Git & GitHub
 
@@ -31,7 +31,7 @@ QA Analyst focused on functional testing, API validation, and quality assurance 
 
 💻 Technical Background (Plus for QA)
 
-- JavaScript (ES6+), TypeScript
+- JavaScript (ES6+), TypeScript, Python
 
 - React, Angular
 
