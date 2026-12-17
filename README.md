@@ -14,7 +14,7 @@ QA Analyst focused on functional testing, API validation, and quality assurance 
 
 - UI/UX Validation
 
-- Test Automation (Selenium - Playwright - Pytest)
+- Test Automation (Selenium - Playwright - Pytest - Maestro)
 
 - Testim
 
